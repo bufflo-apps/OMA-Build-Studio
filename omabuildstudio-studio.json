@@ -1,0 +1,64 @@
+{
+  "apps": [
+    {
+      "id": "omabuildstudio",
+      "name": "OMA Build Studio",
+      "kind": "desktop",
+      "latest": "v6",
+      "zip_prefix": "omabuildstudio",
+      "app_no": 112,
+      "design": "External registration edition with one sample zip, config example, and empty DB schema. Internal menus and internal site addresses removed.",
+      "features": [
+        "v6: no server script file dependency; builds standalone in KVM",
+        "App number 112 (separate from internal BuffloStudio 101, so internal Studio recognizes it as its own app)",
+        "Rust build, source management, and backup in one flow",
+        "Sample app zip included",
+        "Config example and DB schema included",
+        "Auto-recognition setting",
+        "Forgejo setting (off by default)",
+        "Google upload setting via rclone (off by default)",
+        "KVM test guide included",
+        "GitHub upload setting (off by default)"
+      ],
+      "versions": [
+        {
+          "version": "v6",
+          "date": "2026-12-24",
+          "status": "최신",
+          "note": "Fixed compile error: removed server install/service/Forgejo-sync script dependency (server/install-server-services.sh was absent in external zip) and its dead backend jobs. External edition has no server-services menu."
+        },
+        {
+          "version": "v5",
+          "date": "2026-12-24",
+          "status": "빌드 금지",
+          "note": "App number changed 101 -> 112. It shared 101 with internal BuffloStudio, so internal Studio merged it into 101 and it never showed as a separate app."
+        },
+        {
+          "version": "v4",
+          "date": "2026-12-24",
+          "status": "빌드 금지",
+          "note": "README emphasizes Rust build, source management, and backup in one flow."
+        },
+        {
+          "version": "v3",
+          "date": "2026-12-24",
+          "status": "빌드 금지",
+          "note": "GitHub upload kept as a Settings toggle, off by default. Publish/Releases/screenshot/batch GitHub step only run when enabled."
+        },
+        {
+          "version": "v2",
+          "date": "2026-12-24",
+          "status": "빌드 금지",
+          "note": "Removed server services, buffsw/OMA admin open buttons, internal site addresses, and batch internal destinations. Auto-recognition, Forgejo, and Google upload are Settings options."
+        },
+        {
+          "version": "v1",
+          "date": "2026-12-24",
+          "status": "빌드 금지",
+          "note": "External edition separated from internal Bufflo Studio."
+        }
+      ]
+    }
+  ],
+  "latest": "v6"
+}

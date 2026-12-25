@@ -1,0 +1,24 @@
+{
+  "zip_dir": "~/oma-build-studio/zip",
+  "internal_zip_dir": "~/oma-build-studio/internal",
+  "build_dir": "~/oma-build-studio/build",
+  "language": "en",
+  "auto_run": false,
+  "auto_recognition_enabled": true,
+  "forgejo": {
+    "enabled": false,
+    "url": "",
+    "owner": "",
+    "shared_repo_folder": ""
+  },
+  "google_upload": {
+    "enabled": false,
+    "rclone_remote": "",
+    "backup_folder": ""
+  },
+  "sample_zip": "sample/sampleapp-261224-v1.zip",
+  "github_upload": {
+    "enabled": false,
+    "org": ""
+  }
+}

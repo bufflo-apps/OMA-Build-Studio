@@ -1,0 +1,44 @@
+{
+ "$schema": "https://schema.tauri.app/config/2",
+ "app": {
+  "security": {
+   "csp": null
+  },
+  "windows": [
+   {
+    "dragDropEnabled": true,
+    "focus": true,
+    "height": 960,
+    "label": "main",
+    "minHeight": 560,
+    "minWidth": 900,
+    "title": "OMA Build Studio",
+    "width": 1600
+   }
+  ],
+  "withGlobalTauri": true
+ },
+ "build": {
+  "frontendDist": "../src"
+ },
+ "bundle": {
+  "active": true,
+  "icon": [
+   "icons/32x32.png",
+   "icons/128x128.png",
+   "icons/256x256.png",
+   "icons/512x512.png"
+  ],
+  "targets": [
+   "appimage",
+   "deb"
+  ],
+  "resources": [
+   "resources/bufflo_publish.py",
+   "resources/bufflo_release.py"
+  ]
+ },
+ "identifier": "com.oma.buildstudio",
+ "productName": "OMA Build Studio",
+ "version": "0.6.0"
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>OMA Build Studio</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header>
+  <nav id="menu">
+    <button data-act="add-app">앱 추가</button>
+    <button data-act="self-register" title="OMA Build Studio 자기 자신을 101번 앱으로 등록하고 골라요">자기 등록</button>
+    <button data-act="scan">다시 스캔</button>
+    <button data-act="settings">설정</button>
+  </nav>
+  <div class="spacer"></div>
+  <span id="tool-status"></span>
+  <select id="lang"><option value="ko">한국어</option><option value="en">English</option></select>
+  <select id="theme"></select>
+</header>
+<div id="alarm-bar"></div>
+<div id="import-bar"></div>
+<main>
+  <aside id="tree"></aside>
+  <section id="right">
+    <div id="app-head"></div>
+    <nav id="tabs">
+      <button data-tab="design" class="on">설계</button>
+      <button data-tab="versions">버전관리</button>
+      <button data-tab="build">빌드·테스트</button>
+      <button data-tab="upload">업로드</button>
+      <button data-tab="backup">구글 백업</button>
+    </nav>
+    <div id="tab-body"></div>
+  </section>
+</main>
+<footer id="term">
+  <div id="term-head"><span>알림창</span><span class="spacer"></span>
+    <button id="term-clear">지우기</button><button id="term-toggle">접기</button></div>
+  <div id="term-body"></div>
+</footer>
+<div id="version">omabuildstudio-v6 · v0.6.0</div>
+<script src="app.js"></script>
+</body></html>
